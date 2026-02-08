@@ -1,1 +1,176 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+ background-color: #F6F9FB;
+  
+}
+.navbar {
+  background: linear-gradient(135deg, #5039F6, #9712FA);
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.plusBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 0;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.columnHead {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.columnHead i {
+  font-size: 22px;
+  padding:  .625rem 1.875rem .625rem .625rem;
+  border-radius: .625rem;
+}
+.columnHead i.todo{
+  color: #62748E;
+  background-color: #F1F5F9;
+}
+.columnHead i.progress{
+  color: #FE9900;
+  background-color: #FFFBEA;
+}
+.columnHead i.complete{
+  color: #00BD7D;
+  background-color: #EBFDF5;
+}
+
+.columnHead p {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+.cart-task{
+    background-color: #fff;
+    padding: 1.25rem;
+    height: 31.25rem;
+    border-radius: .9375rem;
+     box-shadow: 0 8px 24px rgba(0,0,0,0.08); 
+}
+.taskCard {
+  background:#fff;
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08); 
+ 
+}
+
+.taskTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icons i {
+  margin-left: 10px;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.desc {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 8px 0;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+
+.empty {
+  text-align: center;
+  margin-top: 60px;
+  color: #6b7280;
+}
+
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(17,24,39,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.myModal {
+  width: 560px;
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.myModal h5 {
+  margin: 0 0 16px;
+  font-size: 18px;
+}
+
+.myModal label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.myModal input,
+.myModal textarea,
+.myModal select {
+  width: 100%;
+  margin-top: 6px;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.modalActions button {
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 0;
+  cursor: pointer;
+}
+
+.modalActions .cancel {
+  background: #f3f4f6;
+}
+
+.modalActions .add {
+  background: #5b3df5;
+  color: white;
+}
